@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="295" height="102" viewBox="0 0 295 102" role="img">
+    <defs>
+      <style>
+    @font-face {
+      font-family: JetBrainsMono;
+      src: url(data:font/woff2;base64,d09GMgABAAAAAAU0ABAAAAAACiwAAATaAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhxaBmA/U1RBVF4AgQwRCAqHaIYfCyQAATYCJANEBCAFhD4HIAwHGycIUZRRzi5kXx3YYEwr8AstCadJG3S9rFbfWmI8/k3JK3i7cBXP/7Pft33ukxFzPBKJYg1PUxGLFuIkQqMUldUJlUTotP9/udlPAn1lpmKOB7MmNfHTrp9gXRVZEzlc2430iRA9iUdIojZ9dcTB7cWWcRi41/8A77Dzv7Ds6tD0Np2gdJFQBCKQCZVWrBVLt9aBQhDunfrbewAD9vb+47/U7oQAr/ztTQTjgFJiVIybEMGodSGI8xfXZ5C0MBAgGHUWKzOzvbBNgQVZ5Ob1VQH6VQoBQ/P4GTVAQhBoAQxr+os15Pq27maKjjqqSuBaPj2HukkGxYiAN+ZeHQA/bevrP/+sOP8eIdhGvPnroI7VLWzjihhWmEdhH/n8nhIg4MFhA7mLY/w4aURlGiBoUGnzmvqKam/MIchvUGgO1ib/u3C8AFZ5oIzaxpiYW9s5ecA4lfmCcWTs6Y44aL89dtluk9VWWBryV0BZO5A7mAHYLe/KLsgrYBmYB6BEhKIiDUjiLxZkeGR8vL+TlxvfPRQHIeSe4IIbcB0qR6U1uHyZ3W+GNQJzXcEFECJFdS4mMYU5iEIEcQ91haZxdjtBWRwOPN5mA9JstZaPd3S8djTOKjS2OVMUpmo8ImJmZflKGbOVoXkRMyvKQGK2HFPVuGruQt/Zi4NrcCVZNm5ZFGPCck1ZQxAgGUhEIH/zCSpC+K+A+erlBMIDLnBS6uVwbLXWEGQ4uGICU4hwJTG4rpTUMY75IMaviQIOsFyH+YHGCYVgIBFl2YTGbdizZ9whwnIYjz8I5gP0wZtDDtysER+9G/VhXPeoHvz3LAsJ4Xv+03prRXHOo4SiBCqnGOpuVatfqatlpPBVIfTjc8dkFwOfx9ZL6Xomm6XrpIZt0NUxOQxdn8MU6oysMduYeHRaExHhl4KYl9kuVlW5VquyTSmmdINKIGIONIdl+xX2ZOnk5Q0SprFfN1RWK5P1G+Ylq2ihmLnYEp7pV9CXrZf7tErhv+ftM3VT+Huu+fs/2jORX9f6fk/4zatoqczNa6koW6eSnVJLmQS22jm9X0lFQ19T6dDKLvd3+to0ZXpykYnOXyOU8kVPgM9jGmXyetOsZHldoWFMpC65qVyhXplqkH9prXZO7V8Yz8YyyWlGA5PGhHKhrPj4sHXFHOveYhgkyYiNTxO/5S/3NkWVR2wuBjaugPVyiLhJImmKcWVSvCg2Sa7OS15WsjzqZEjwk6gVmcujn4SE7KC/CPwxkUWhYcWRkcVhoUVAxgEGACfwcK9nQgIAlAGQfIpnriEAgFRyRr37crPBXf/VmaJeAADcvrZqHjr/1pVPPzX4ZCX1CAW9AuGPEY2JZkj/wrtAguhMVXoSdTcGBh/w4Q5zKMOA2wVyMPxJgH+CGVMNe6s//rJGYcyRRtoRfPW/psS6O5Qy6Q+lcc40SuuMdkpnVS65d0oURxi32NAeYc7UGH70nachXGczYZaFAGZQUTecSqYILHGBIQ+msvg2bBZbQzFOFjJgnivO41PnPlVAE6FJSeHGguRSKAT0lk62of7lxa3KL8wfsTlS3hfjBTRJ7I5Q2gNexZPdhbw8ruEodCgjFFDYPKu0CUcuDTh8PWJiHVSznwsRTS1sptYFnba+66+gBMIN0gUi8WP+P85E) format('woff2');
+      font-style: normal;
+      font-weight: 400;
+    }
+    @keyframes reveal {
+      0%, 62% { opacity: 1; transform: scale(1); }
+      65%, 69% { opacity: 0; transform: scale(.84); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes tileflip {
+      0%, 62% { opacity: 1; transform: perspective(300px) rotateY(0); }
+      65%, 69% { opacity: 0; transform: perspective(300px) rotateY(90deg); }
+      100% { opacity: 1; transform: perspective(300px) rotateY(0); }
+    }
+    @keyframes blockdrop {
+      0%, 62% { opacity: 1; transform: translateY(0); }
+      65%, 69% { opacity: 0; transform: translateY(-14px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes sweep {
+      0%, 68% { opacity: 0; transform: translateX(-140%); }
+      72% { opacity: .48; }
+      92%, 100% { opacity: 0; transform: translateX(140%); }
+    }
+    .card-bg { fill: #FBF3EC; }
+    .card-border { fill: none; stroke: #EAD3CC; stroke-width: 2; }
+    .muted { fill: #7A5E5A; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transform: none !important;
+      }
+    }
+  </style>
+    </defs>
+    <rect class="card-bg" width="295" height="102" rx="16"/>
+    <rect class="card-border" x="1" y="1" width="293" height="100" rx="15"/>
+
+    <rect x="14" y="14" width="267" height="74" rx="8" fill="#FBF3EC" stroke="#EAD3CC"/>
+    <rect x="24" y="27" width="44" height="44" rx="6" fill="#F7C6BF"/>
+    <g transform="translate(25 34)" fill="none" stroke="#1E0B0C" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="round">
+        <rect x="1" y="4" width="26" height="20" rx="2"/><path d="m2 6 12 9L26 6"/>
+      </g>
+    <text x="82" y="54" fill="#1E0B0C" font-family="JetBrainsMono, monospace" font-size="11" font-weight="600" text-anchor="start" >email</text>
+    <text x="82" y="72" fill="#7A5E5A" font-family="JetBrainsMono, monospace" font-size="7" font-weight="500" text-anchor="start" >SAY HELLO</text>
+    <rect x="241" y="47" width="5" height="5" rx="1" fill="#F08A80"/><rect x="249" y="47" width="5" height="5" rx="1" fill="#E1141A"/><rect x="257" y="47" width="5" height="5" rx="1" fill="#9A0B10"/>
+
+  </svg>

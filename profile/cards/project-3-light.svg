@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="250" viewBox="0 0 630 250" role="img">
+    <defs>
+      <style>
+    @font-face {
+      font-family: JetBrainsMono;
+      src: url(data:font/woff2;base64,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) format('woff2');
+      font-style: normal;
+      font-weight: 400;
+    }
+    @keyframes reveal {
+      0%, 62% { opacity: 1; transform: scale(1); }
+      65%, 69% { opacity: 0; transform: scale(.84); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes tileflip {
+      0%, 62% { opacity: 1; transform: perspective(300px) rotateY(0); }
+      65%, 69% { opacity: 0; transform: perspective(300px) rotateY(90deg); }
+      100% { opacity: 1; transform: perspective(300px) rotateY(0); }
+    }
+    @keyframes blockdrop {
+      0%, 62% { opacity: 1; transform: translateY(0); }
+      65%, 69% { opacity: 0; transform: translateY(-14px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes sweep {
+      0%, 68% { opacity: 0; transform: translateX(-140%); }
+      72% { opacity: .48; }
+      92%, 100% { opacity: 0; transform: translateX(140%); }
+    }
+    .card-bg { fill: #FBF3EC; }
+    .card-border { fill: none; stroke: #EAD3CC; stroke-width: 2; }
+    .muted { fill: #7A5E5A; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transform: none !important;
+      }
+    }
+  </style>
+    </defs>
+    <rect class="card-bg" width="630" height="250" rx="16"/>
+    <rect class="card-border" x="1" y="1" width="628" height="248" rx="15"/>
+
+    <rect x="1" y="1" width="628" height="248" rx="15" fill="#FBF3EC"/>
+    <rect x="20" y="20" width="34" height="34" rx="6" fill="#F1E2DD"/>
+    <rect x="30" y="30" width="14" height="14" rx="2" fill="#E1141A"/>
+    <text x="68" y="43" fill="#1E0B0C" font-family="JetBrainsMono, monospace" font-size="14" font-weight="700" text-anchor="start" >Centurian Restaurant</text>
+    <text x="28" y="91" fill="#7A5E5A" font-family="JetBrainsMono, monospace" font-size="10" font-weight="400" text-anchor="start" >A modern and responsive restaurant website designed to showcase restaurant</text><text x="28" y="110" fill="#7A5E5A" font-family="JetBrainsMono, monospace" font-size="10" font-weight="400" text-anchor="start" >information, menus, and provide an engaging customer experience</text>
+    <rect x="28" y="164" width="9" height="9" rx="2" fill="#E1141A"/>
+    <text x="45" y="173" fill="#1E0B0C" font-family="JetBrainsMono, monospace" font-size="9" font-weight="500" text-anchor="start" >HTML/CSS/JavaScript</text>
+    <text x="600" y="173" fill="#7A5E5A" font-family="JetBrainsMono, monospace" font-size="8" font-weight="500" text-anchor="end" >REPO 03</text>
+    <g style="animation: reveal 12s cubic-bezier(.2,.7,.2,1) 0.467s infinite both; transform-box: fill-box; transform-origin: center">
+      <rect x="28" y="206" width="133.60000000000002" height="22" rx="4" fill="#F7C6BF"/>
+      <text x="94.80000000000001" y="221" fill="#1E0B0C" font-family="JetBrainsMono, monospace" font-size="8" font-weight="500" text-anchor="middle" >Restaurant Website</text>
+    </g><g style="animation: reveal 12s cubic-bezier(.2,.7,.2,1) 0.700s infinite both; transform-box: fill-box; transform-origin: center">
+      <rect x="170.60000000000002" y="206" width="127.4" height="22" rx="4" fill="#F7C6BF"/>
+      <text x="234.3" y="221" fill="#1E0B0C" font-family="JetBrainsMono, monospace" font-size="8" font-weight="500" text-anchor="middle" >Responsive Design</text>
+    </g><g style="animation: reveal 12s cubic-bezier(.2,.7,.2,1) 0.933s infinite both; transform-box: fill-box; transform-origin: center">
+      <rect x="307" y="206" width="78" height="22" rx="4" fill="#F7C6BF"/>
+      <text x="346" y="221" fill="#1E0B0C" font-family="JetBrainsMono, monospace" font-size="8" font-weight="500" text-anchor="middle" >UI/UX</text>
+    </g>
+
+  </svg>

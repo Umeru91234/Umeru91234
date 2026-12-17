@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="295" height="102" viewBox="0 0 295 102" role="img">
+    <defs>
+      <style>
+    @font-face {
+      font-family: JetBrainsMono;
+      src: url(data:font/woff2;base64,d09GMgABAAAAAAT4ABAAAAAAChQAAASdAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVF4AbBEICodchgkLKAABNgIkA0wEIAWEPgcgDAcb/wdRlFHONGRfHfBExB51QySoqrsA0NBQW/0IhAW0YRUB4T91xJfwGEG1X2/P7rur+7tHAQKZiooEckgKUBLYsHAxBqF8hIkLC0Pw83Xam6QSA01j/XqCgtPAa54gn6grFCx8hE/b/2WNhYmGd19sGQ8H5iNr/Q8QDzsTHhAv1la9xSMRolqIDImWSWLWIDE0mltIJCIhkdVek0r+ED+0//Sp2aC7yYF6e1cCXUCShSJ0dYW+IUygmKoMtnK1rg+SNPBfECiWkaBMxKrOWNC9CUHavFFbpftbCjdMimMnJ5yQhMDQAOjE25K4fFiTtsdtLdLVIgpsYLsg9qJFBBIj+LLhB1o/AF6aKdR/Nkz+k7aZsDsvRpqf3mCmeCF0JIxFxVyUUwdngxgO3zEnNhDmK5AgCymGAIGMFE3cJj1Fau6MvSBeg4R8sDnw08XZDoyWhSqZSU3HBBlHCn0xk5yOoYsEv4J76obrrjnjmH0F/ywh/msAxgDML5JjIohDAPYbu7AowKTIfwUnCY7fLXO7ae3Ro/vpI4ORCf2UMaO7qa2eLoCkgupND5xgUzSK5SuxWOq1SATKlWjK1TCky5HUazEsSlSXw+HUVk0116bkkmrUVome0lRDrqaXuPbs3YFSm7J3T6njjMn1DWyOYflYc6tXSSIpJeVLlJ69DPT2DacQeN2BTVFsUYHSqjanNl3ZMQwuM0yAEVFziV6qenOVpbI1RlXS5dTqALfWF6ny2w87Nt3BrtxNvXYbVtyafHMcab80mZuoWgQjby+igX89G3ky6CQZ7WbYxRoJwwaOJJGM0Og2MSEQSXBcIhZoBRIpOJpIKiC2o5/nRXT7CA32vCE4XzmEmGT6agIS7WDtQOuAAwLd5Rs0CIg3Cz54i+JUFFPd3sGK/N5bSE2t3wutJPZu2jVEms2u0mw2sVZMswfEJlwFBBpBHMJ5wlwBh4P1zTfZBIM1IhGzRuUK2Za2pVtwhYovUCjxLSOv+EU8xmDahBodKc7dLZzbzAyx1m/gSBU8XCrnbABtssysEublkMQb4jB2Pi9PgNTS3gnXyBE7EvPquWKpaKeIncsWyQU7BW8A/ejhqrMoLnwdwazSoJVL96F9+4h979A7qbBnJ4IWIz7vmJ2wC4QyNkckE5TfOxbwQuvV5vIKVF2NKsrNQJmvh7bRVQsVbAFIS3Kyu0ggLW8esS41j2T2fO3k/AXw9sXJveDsb579/c/93wqVhvI7tCUQ/BaOtH2CsJVdYPzYmBpCSJiEERgCG5AQsBLdRiuU7Leypz8T4KPAGFt03NW+5nxZQnVVFs0InvpRMcJU7xhJ3xtGtsJWRmOpaUbLZDp622I1AkHXeGtzhKpiDHSV/9RQCjbycBnjphY0xok0YdAU0oxZQRpTgiT8xpDcAvQ83DzaIVNmhDiN8RswxS+A5OFWhaYDTbfu7fYqLqWqcMNg4TQk8MuLG5VfmC/l4bWQ/4uqp5q7omCVvg5MVfHkSSZ+HnOmTGydJBYSNMvDv8jcdOTaIK8Ank6dZpAmPy5kXIcJHi6dF3Ta+d1oMypfvv+hASHxYWzNAQAA) format('woff2');
+      font-style: normal;
+      font-weight: 400;
+    }
+    @keyframes reveal {
+      0%, 62% { opacity: 1; transform: scale(1); }
+      65%, 69% { opacity: 0; transform: scale(.84); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes tileflip {
+      0%, 62% { opacity: 1; transform: perspective(300px) rotateY(0); }
+      65%, 69% { opacity: 0; transform: perspective(300px) rotateY(90deg); }
+      100% { opacity: 1; transform: perspective(300px) rotateY(0); }
+    }
+    @keyframes blockdrop {
+      0%, 62% { opacity: 1; transform: translateY(0); }
+      65%, 69% { opacity: 0; transform: translateY(-14px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes sweep {
+      0%, 68% { opacity: 0; transform: translateX(-140%); }
+      72% { opacity: .48; }
+      92%, 100% { opacity: 0; transform: translateX(140%); }
+    }
+    .card-bg { fill: #FBF3EC; }
+    .card-border { fill: none; stroke: #EAD3CC; stroke-width: 2; }
+    .muted { fill: #7A5E5A; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transform: none !important;
+      }
+    }
+  </style>
+    </defs>
+    <rect class="card-bg" width="295" height="102" rx="16"/>
+    <rect class="card-border" x="1" y="1" width="293" height="100" rx="15"/>
+
+    <rect x="14" y="14" width="267" height="74" rx="8" fill="#FBF3EC" stroke="#EAD3CC"/>
+    <rect x="24" y="27" width="44" height="44" rx="6" fill="#F7C6BF"/>
+    <g transform="translate(24 34) scale(1.25)"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#181717"/></g>
+    <text x="82" y="54" fill="#1E0B0C" font-family="JetBrainsMono, monospace" font-size="11" font-weight="600" text-anchor="start" >GitHub</text>
+    <text x="82" y="72" fill="#7A5E5A" font-family="JetBrainsMono, monospace" font-size="7" font-weight="500" text-anchor="start" >OPEN PROFILE</text>
+    <rect x="241" y="47" width="5" height="5" rx="1" fill="#F08A80"/><rect x="249" y="47" width="5" height="5" rx="1" fill="#E1141A"/><rect x="257" y="47" width="5" height="5" rx="1" fill="#9A0B10"/>
+
+  </svg>

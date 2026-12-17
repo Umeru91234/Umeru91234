@@ -1,117 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="630" height="360" viewBox="0 0 630 360" role="img">
-  <defs>
-    <style>
-      .card-bg { fill: #FBF3EC; }
-      .card-border { fill: none; stroke: #EAD3CC; stroke-width: 2; }
-      .text-main { fill: #1E0B0C; font-family: 'JetBrains Mono', monospace; }
-      .text-secondary { fill: #7A5E5A; font-family: 'JetBrains Mono', monospace; }
-    </style>
-  </defs>
-  <rect class="card-bg" width="630" height="360" rx="12" />
-  <rect class="card-border" x="1" y="1" width="628" height="358" rx="12" />
-  
-  <style>
-    @keyframes blockDroplight {
-      0%, 15% { opacity: 0; transform: translateY(-20px); }
-      20%, 85% { opacity: 1; transform: translateY(0); }
-      90%, 100% { opacity: 1; transform: translateY(0); }
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="330" viewBox="0 0 630 330" role="img">
+    <defs>
+      <style>
+    @font-face {
+      font-family: JetBrainsMono;
+      src: url(data:font/woff2;base64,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) format('woff2');
+      font-style: normal;
+      font-weight: 400;
+    }
+    @keyframes reveal {
+      0%, 62% { opacity: 1; transform: scale(1); }
+      65%, 69% { opacity: 0; transform: scale(.84); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes tileflip {
+      0%, 62% { opacity: 1; transform: perspective(300px) rotateY(0); }
+      65%, 69% { opacity: 0; transform: perspective(300px) rotateY(90deg); }
+      100% { opacity: 1; transform: perspective(300px) rotateY(0); }
+    }
+    @keyframes blockdrop {
+      0%, 62% { opacity: 1; transform: translateY(0); }
+      65%, 69% { opacity: 0; transform: translateY(-14px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes sweep {
+      0%, 68% { opacity: 0; transform: translateX(-140%); }
+      72% { opacity: .48; }
+      92%, 100% { opacity: 0; transform: translateX(140%); }
+    }
+    .card-bg { fill: #FBF3EC; }
+    .card-border { fill: none; stroke: #EAD3CC; stroke-width: 2; }
+    .muted { fill: #7A5E5A; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transform: none !important;
+      }
     }
   </style>
+    </defs>
+    <rect class="card-bg" width="630" height="330" rx="16"/>
+    <rect class="card-border" x="1" y="1" width="628" height="328" rx="15"/>
 
-  <text x="40" y="40" font-size="20" fill="#1E0B0C" font-family="'JetBrains Mono', monospace" text-anchor="start" font-weight="bold">Stats</text>
-
-  <g transform="translate(40, 80)">
-    
-        <g transform="translate(0, 0)">
-          
-            <rect x="10" y="130" width="80" height="18" rx="3" fill="#F7C6BF" opacity="0" style="animation: blockDroplight 12s ease 0s infinite" />
-          
-            <rect x="10" y="110" width="80" height="18" rx="3" fill="#F08A80" opacity="0" style="animation: blockDroplight 12s ease 0.1s infinite" />
-          
-            <rect x="10" y="90" width="80" height="18" rx="3" fill="#E1141A" opacity="0" style="animation: blockDroplight 12s ease 0.2s infinite" />
-          
-            <rect x="10" y="70" width="80" height="18" rx="3" fill="#9A0B10" opacity="0" style="animation: blockDroplight 12s ease 0.30000000000000004s infinite" />
-          
-            <rect x="10" y="50" width="80" height="18" rx="3" fill="#9A0B10" opacity="0" style="animation: blockDroplight 12s ease 0.4s infinite" />
-          
-            <rect x="10" y="30" width="80" height="18" rx="3" fill="#9A0B10" opacity="0" style="animation: blockDroplight 12s ease 0.5s infinite" />
-          
-            <rect x="10" y="10" width="80" height="18" rx="3" fill="#9A0B10" opacity="0" style="animation: blockDroplight 12s ease 0.6000000000000001s infinite" />
-          
-            <rect x="10" y="-10" width="80" height="18" rx="3" fill="#9A0B10" opacity="0" style="animation: blockDroplight 12s ease 0.7000000000000001s infinite" />
-          
-          <text x="50" y="-20" text-anchor="middle" font-size="16" fill="#1E0B0C" font-family="'JetBrains Mono', monospace" font-weight="bold">847</text>
-          <text x="50" y="180" text-anchor="middle" font-size="12" fill="#7A5E5A" font-family="'JetBrains Mono', monospace">Commits</text>
-        </g>
-      
-        <g transform="translate(110, 0)">
-          
-            <rect x="10" y="130" width="80" height="18" rx="3" fill="#F7C6BF" opacity="0" style="animation: blockDroplight 12s ease 0.15s infinite" />
-          
-            <rect x="10" y="110" width="80" height="18" rx="3" fill="#F08A80" opacity="0" style="animation: blockDroplight 12s ease 0.25s infinite" />
-          
-            <rect x="10" y="90" width="80" height="18" rx="3" fill="#E1141A" opacity="0" style="animation: blockDroplight 12s ease 0.35s infinite" />
-          
-            <rect x="10" y="70" width="80" height="18" rx="3" fill="#9A0B10" opacity="0" style="animation: blockDroplight 12s ease 0.45000000000000007s infinite" />
-          
-            <rect x="10" y="50" width="80" height="18" rx="3" fill="#9A0B10" opacity="0" style="animation: blockDroplight 12s ease 0.55s infinite" />
-          
-            <rect x="10" y="30" width="80" height="18" rx="3" fill="#9A0B10" opacity="0" style="animation: blockDroplight 12s ease 0.65s infinite" />
-          
-          <text x="50" y="20" text-anchor="middle" font-size="16" fill="#1E0B0C" font-family="'JetBrains Mono', monospace" font-weight="bold">156</text>
-          <text x="50" y="180" text-anchor="middle" font-size="12" fill="#7A5E5A" font-family="'JetBrains Mono', monospace">PRs</text>
-        </g>
-      
-        <g transform="translate(220, 0)">
-          
-            <rect x="10" y="130" width="80" height="18" rx="3" fill="#F7C6BF" opacity="0" style="animation: blockDroplight 12s ease 0.3s infinite" />
-          
-            <rect x="10" y="110" width="80" height="18" rx="3" fill="#F08A80" opacity="0" style="animation: blockDroplight 12s ease 0.4s infinite" />
-          
-            <rect x="10" y="90" width="80" height="18" rx="3" fill="#E1141A" opacity="0" style="animation: blockDroplight 12s ease 0.5s infinite" />
-          
-            <rect x="10" y="70" width="80" height="18" rx="3" fill="#9A0B10" opacity="0" style="animation: blockDroplight 12s ease 0.6000000000000001s infinite" />
-          
-            <rect x="10" y="50" width="80" height="18" rx="3" fill="#9A0B10" opacity="0" style="animation: blockDroplight 12s ease 0.7s infinite" />
-          
-          <text x="50" y="40" text-anchor="middle" font-size="16" fill="#1E0B0C" font-family="'JetBrains Mono', monospace" font-weight="bold">89</text>
-          <text x="50" y="180" text-anchor="middle" font-size="12" fill="#7A5E5A" font-family="'JetBrains Mono', monospace">Issues</text>
-        </g>
-      
-        <g transform="translate(330, 0)">
-          
-            <rect x="10" y="130" width="80" height="18" rx="3" fill="#F7C6BF" opacity="0" style="animation: blockDroplight 12s ease 0.44999999999999996s infinite" />
-          
-            <rect x="10" y="110" width="80" height="18" rx="3" fill="#F08A80" opacity="0" style="animation: blockDroplight 12s ease 0.5499999999999999s infinite" />
-          
-            <rect x="10" y="90" width="80" height="18" rx="3" fill="#E1141A" opacity="0" style="animation: blockDroplight 12s ease 0.6499999999999999s infinite" />
-          
-            <rect x="10" y="70" width="80" height="18" rx="3" fill="#9A0B10" opacity="0" style="animation: blockDroplight 12s ease 0.75s infinite" />
-          
-            <rect x="10" y="50" width="80" height="18" rx="3" fill="#9A0B10" opacity="0" style="animation: blockDroplight 12s ease 0.85s infinite" />
-          
-            <rect x="10" y="30" width="80" height="18" rx="3" fill="#9A0B10" opacity="0" style="animation: blockDroplight 12s ease 0.95s infinite" />
-          
-          <text x="50" y="20" text-anchor="middle" font-size="16" fill="#1E0B0C" font-family="'JetBrains Mono', monospace" font-weight="bold">234</text>
-          <text x="50" y="180" text-anchor="middle" font-size="12" fill="#7A5E5A" font-family="'JetBrains Mono', monospace">Stars</text>
-        </g>
-      
-        <g transform="translate(440, 0)">
-          
-            <rect x="10" y="130" width="80" height="18" rx="3" fill="#F7C6BF" opacity="0" style="animation: blockDroplight 12s ease 0.6s infinite" />
-          
-            <rect x="10" y="110" width="80" height="18" rx="3" fill="#F08A80" opacity="0" style="animation: blockDroplight 12s ease 0.7s infinite" />
-          
-            <rect x="10" y="90" width="80" height="18" rx="3" fill="#E1141A" opacity="0" style="animation: blockDroplight 12s ease 0.8s infinite" />
-          
-            <rect x="10" y="70" width="80" height="18" rx="3" fill="#9A0B10" opacity="0" style="animation: blockDroplight 12s ease 0.9s infinite" />
-          
-            <rect x="10" y="50" width="80" height="18" rx="3" fill="#9A0B10" opacity="0" style="animation: blockDroplight 12s ease 1s infinite" />
-          
-          <text x="50" y="40" text-anchor="middle" font-size="16" fill="#1E0B0C" font-family="'JetBrains Mono', monospace" font-weight="bold">42</text>
-          <text x="50" y="180" text-anchor="middle" font-size="12" fill="#7A5E5A" font-family="'JetBrains Mono', monospace">Repos</text>
-        </g>
-      
+    <text x="30" y="42" fill="#1E0B0C" font-family="JetBrainsMono, monospace" font-size="16" font-weight="700" text-anchor="start" >ACTIVITY</text>
+    <g>
+    <rect x="500" y="20" width="98" height="22" rx="5" fill="#F7C6BF"/>
+    <text x="549" y="35" fill="#1E0B0C" font-family="JetBrainsMono, monospace" font-size="8" font-weight="700" text-anchor="middle" >SAMPLE DATA</text>
   </g>
-  
-</svg>
+    <line x1="34" y1="262" x2="596" y2="262" stroke="#EAD3CC" stroke-width="2"/>
+    <g>
+        <rect x="48" y="249" width="58" height="10" rx="2" fill="#F7C6BF" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 0.000s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="48" y="236" width="58" height="10" rx="2" fill="#F7C6BF" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 0.045s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="48" y="223" width="58" height="10" rx="2" fill="#F08A80" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 0.090s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="48" y="210" width="58" height="10" rx="2" fill="#F08A80" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 0.135s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="48" y="197" width="58" height="10" rx="2" fill="#E1141A" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 0.180s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="48" y="184" width="58" height="10" rx="2" fill="#E1141A" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 0.224s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="48" y="171" width="58" height="10" rx="2" fill="#9A0B10" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 0.269s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="48" y="158" width="58" height="10" rx="2" fill="#9A0B10" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 0.314s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="48" y="145" width="58" height="10" rx="2" fill="#9A0B10" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 0.359s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="48" y="132" width="58" height="10" rx="2" fill="#9A0B10" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 0.404s infinite both; transform-box: fill-box; transform-origin: center"/>
+        <text x="77" y="122" fill="#1E0B0C" font-family="JetBrainsMono, monospace" font-size="11" font-weight="700" text-anchor="middle" >847</text>
+        <text x="77" y="285" fill="#7A5E5A" font-family="JetBrainsMono, monospace" font-size="9" font-weight="500" text-anchor="middle" >Commits</text>
+      </g><g>
+        <rect x="159" y="249" width="58" height="10" rx="2" fill="#F7C6BF" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 0.451s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="159" y="236" width="58" height="10" rx="2" fill="#F7C6BF" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 0.508s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="159" y="223" width="58" height="10" rx="2" fill="#F08A80" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 0.564s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="159" y="210" width="58" height="10" rx="2" fill="#F08A80" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 0.621s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="159" y="197" width="58" height="10" rx="2" fill="#E1141A" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 0.677s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="159" y="184" width="58" height="10" rx="2" fill="#E1141A" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 0.733s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="159" y="171" width="58" height="10" rx="2" fill="#9A0B10" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 0.790s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="159" y="158" width="58" height="10" rx="2" fill="#9A0B10" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 0.846s infinite both; transform-box: fill-box; transform-origin: center"/>
+        <text x="188" y="153.51709189509248" fill="#1E0B0C" font-family="JetBrainsMono, monospace" font-size="11" font-weight="700" text-anchor="middle" >156</text>
+        <text x="188" y="285" fill="#7A5E5A" font-family="JetBrainsMono, monospace" font-size="9" font-weight="500" text-anchor="middle" >PRs</text>
+      </g><g>
+        <rect x="270" y="249" width="58" height="10" rx="2" fill="#F7C6BF" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 0.906s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="270" y="236" width="58" height="10" rx="2" fill="#F7C6BF" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 0.971s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="270" y="223" width="58" height="10" rx="2" fill="#F08A80" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 1.035s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="270" y="210" width="58" height="10" rx="2" fill="#F08A80" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 1.100s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="270" y="197" width="58" height="10" rx="2" fill="#E1141A" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 1.165s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="270" y="184" width="58" height="10" rx="2" fill="#E1141A" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 1.229s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="270" y="171" width="58" height="10" rx="2" fill="#9A0B10" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 1.294s infinite both; transform-box: fill-box; transform-origin: center"/>
+        <text x="299" y="163.91486649607197" fill="#1E0B0C" font-family="JetBrainsMono, monospace" font-size="11" font-weight="700" text-anchor="middle" >89</text>
+        <text x="299" y="285" fill="#7A5E5A" font-family="JetBrainsMono, monospace" font-size="9" font-weight="500" text-anchor="middle" >Issues</text>
+      </g><g>
+        <rect x="381" y="249" width="58" height="10" rx="2" fill="#F7C6BF" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 1.354s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="381" y="236" width="58" height="10" rx="2" fill="#F7C6BF" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 1.410s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="381" y="223" width="58" height="10" rx="2" fill="#F08A80" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 1.467s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="381" y="210" width="58" height="10" rx="2" fill="#F08A80" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 1.523s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="381" y="197" width="58" height="10" rx="2" fill="#E1141A" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 1.579s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="381" y="184" width="58" height="10" rx="2" fill="#E1141A" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 1.636s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="381" y="171" width="58" height="10" rx="2" fill="#9A0B10" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 1.692s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="381" y="158" width="58" height="10" rx="2" fill="#9A0B10" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 1.749s infinite both; transform-box: fill-box; transform-origin: center"/>
+        <text x="410" y="145.98013461328696" fill="#1E0B0C" font-family="JetBrainsMono, monospace" font-size="11" font-weight="700" text-anchor="middle" >234</text>
+        <text x="410" y="285" fill="#7A5E5A" font-family="JetBrainsMono, monospace" font-size="9" font-weight="500" text-anchor="middle" >Stars</text>
+      </g><g>
+        <rect x="492" y="249" width="58" height="10" rx="2" fill="#F7C6BF" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 1.821s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="492" y="236" width="58" height="10" rx="2" fill="#F7C6BF" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 1.897s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="492" y="223" width="58" height="10" rx="2" fill="#F08A80" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 1.972s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="492" y="210" width="58" height="10" rx="2" fill="#F08A80" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 2.048s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="492" y="197" width="58" height="10" rx="2" fill="#E1141A" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 2.124s infinite both; transform-box: fill-box; transform-origin: center"/><rect x="492" y="184" width="58" height="10" rx="2" fill="#E1141A" style="animation: blockdrop 12s cubic-bezier(.2,.7,.2,1) 2.200s infinite both; transform-box: fill-box; transform-origin: center"/>
+        <text x="521" y="177.7168020353468" fill="#1E0B0C" font-family="JetBrainsMono, monospace" font-size="11" font-weight="700" text-anchor="middle" >42</text>
+        <text x="521" y="285" fill="#7A5E5A" font-family="JetBrainsMono, monospace" font-size="9" font-weight="500" text-anchor="middle" >Repos</text>
+      </g>
+    <text x="30" y="312" fill="#7A5E5A" font-family="JetBrainsMono, monospace" font-size="8" font-weight="400" text-anchor="start" >logarithmic scale</text>
+
+  </svg>

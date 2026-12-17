@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="250" viewBox="0 0 630 250" role="img">
+    <defs>
+      <style>
+    @font-face {
+      font-family: JetBrainsMono;
+      src: url(data:font/woff2;base64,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) format('woff2');
+      font-style: normal;
+      font-weight: 400;
+    }
+    @keyframes reveal {
+      0%, 62% { opacity: 1; transform: scale(1); }
+      65%, 69% { opacity: 0; transform: scale(.84); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes tileflip {
+      0%, 62% { opacity: 1; transform: perspective(300px) rotateY(0); }
+      65%, 69% { opacity: 0; transform: perspective(300px) rotateY(90deg); }
+      100% { opacity: 1; transform: perspective(300px) rotateY(0); }
+    }
+    @keyframes blockdrop {
+      0%, 62% { opacity: 1; transform: translateY(0); }
+      65%, 69% { opacity: 0; transform: translateY(-14px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes sweep {
+      0%, 68% { opacity: 0; transform: translateX(-140%); }
+      72% { opacity: .48; }
+      92%, 100% { opacity: 0; transform: translateX(140%); }
+    }
+    .card-bg { fill: #140A0B; }
+    .card-border { fill: none; stroke: #2E1A1C; stroke-width: 2; }
+    .muted { fill: #A98F8B; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transform: none !important;
+      }
+    }
+  </style>
+    </defs>
+    <rect class="card-bg" width="630" height="250" rx="16"/>
+    <rect class="card-border" x="1" y="1" width="628" height="248" rx="15"/>
+
+    <rect x="1" y="1" width="628" height="248" rx="15" fill="#140A0B"/>
+    <rect x="20" y="20" width="34" height="34" rx="6" fill="#24100F"/>
+    <rect x="30" y="30" width="14" height="14" rx="2" fill="#E1141A"/>
+    <text x="68" y="43" fill="#FBF3EC" font-family="JetBrainsMono, monospace" font-size="14" font-weight="700" text-anchor="start" >Inventory Management System</text>
+    <text x="28" y="91" fill="#A98F8B" font-family="JetBrainsMono, monospace" font-size="10" font-weight="400" text-anchor="start" >A backend inventory management system designed to manage products, monitor</text><text x="28" y="110" fill="#A98F8B" font-family="JetBrainsMono, monospace" font-size="10" font-weight="400" text-anchor="start" >stock levels, and streamline inventory operations</text>
+    <rect x="28" y="164" width="9" height="9" rx="2" fill="#F1E05A"/>
+    <text x="45" y="173" fill="#FBF3EC" font-family="JetBrainsMono, monospace" font-size="9" font-weight="500" text-anchor="start" >JavaScript</text>
+    <text x="600" y="173" fill="#A98F8B" font-family="JetBrainsMono, monospace" font-size="8" font-weight="500" text-anchor="end" >REPO 02</text>
+    <g style="animation: reveal 12s cubic-bezier(.2,.7,.2,1) 0.233s infinite both; transform-box: fill-box; transform-origin: center">
+      <rect x="28" y="206" width="146" height="22" rx="4" fill="#5A0D12"/>
+      <text x="101" y="221" fill="#FBF3EC" font-family="JetBrainsMono, monospace" font-size="8" font-weight="500" text-anchor="middle" >Inventory Management</text>
+    </g><g style="animation: reveal 12s cubic-bezier(.2,.7,.2,1) 0.467s infinite both; transform-box: fill-box; transform-origin: center">
+      <rect x="183" y="206" width="78" height="22" rx="4" fill="#5A0D12"/>
+      <text x="222" y="221" fill="#FBF3EC" font-family="JetBrainsMono, monospace" font-size="8" font-weight="500" text-anchor="middle" >Backend</text>
+    </g><g style="animation: reveal 12s cubic-bezier(.2,.7,.2,1) 0.700s infinite both; transform-box: fill-box; transform-origin: center">
+      <rect x="270" y="206" width="102.60000000000001" height="22" rx="4" fill="#5A0D12"/>
+      <text x="321.3" y="221" fill="#FBF3EC" font-family="JetBrainsMono, monospace" font-size="8" font-weight="500" text-anchor="middle" >Stock Control</text>
+    </g>
+
+  </svg>

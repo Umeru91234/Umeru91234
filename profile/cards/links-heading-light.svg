@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="104" viewBox="0 0 1280 104" role="img">
+    <defs>
+      <style>
+    @font-face {
+      font-family: JetBrainsMono;
+      src: url(data:font/woff2;base64,d09GMgABAAAAAAfsABAAAAAAEAwAAAeNAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGi4bHhyDIAZgP1NUQVReAIEkEQgKj3CMYwtGAAE2AiQDgQgEIAWEPgcgDAcbHw1RVHLeJ/uqIB47RlUmolLWFpPTirw4F+1C+X+71WzML7LKxTR4opyvb2Ylxd41fWKFCU5J4Wq37F8+BbiAcE7YUKYTkfVTnv9/Hoy0F0zr9E5mpnLqKVIoFd7zl5YQV3f5d6BXAsrg5olEHOCJYww4MJpw8xEnKx8rp+sg4a+1X71397HGjwxJLWRSImTSm/d1Z2e/+B5iycQinrJ7whudUKxkQifTE9twRqrGKsp1Ic9nau8WARIAgOIjxBESJBBSpBAyZBCqaUAQwNJKKzJjli8K6/EAIgAIYBnDKiuRk08eKIw6sJVGZMUy73EsSVWbCcjOun1rawS7D3RLLdiKQJwbeVQXLD/zKZfYQvKBVzOGftTbFwoxhABFEFKobqn2RTBjxoJPhXd0k2KUWH7E39lnEx8jPchghCygkhdoxgDDjoL2DqngS+WWpEZ4AkB4ZvIwRpLNMSJc3EKczJ6XHrBhVrPJagKGtHMYCUmRLebJQlAmqHaO4QARXUkyRG0R7tGZATPlNo14ukbuwQfN6xqA+e3OsglepgAKcYr8WRAOnXcAvEMYNpn/Kp9A8uvJTIic+qwM2ks/BEJ8BCGGArUYoAd6/e76aAWw9wutFWmEXtQTYBBUMgAIYAAVT+4BfQPQeR/ZBMh7sCIMM5fW7YGazpd77fMGMZ2DT1BUUYWia2Ds7DZFEQr2rQIiCsrq2kIbUfFD/egtb3rFy17wiIc96AFnnXH6iiAQEiRCWusGMy4OQRcDRoFlgDFEa2lUxKBkbk5tqzaKiAqFQwXChA2qq1P9Y22uIeU2arYNtk/9/LXra6o7El5dKrE1XyqJyZXLrrNYxOZKNl9As0XXWRaXLRScnyRBquigET2P82zdbTz61zjn2U1HplEmpnHDqs6yGEbCfN0cc3muNGoV0eyIlXtFxz1ypZEJullJYr2VebzKOcldCbytVrclasU2ZJnt4pVfInvZ2VH6WqzvWDF9cgQBarY5+/aJrH9TP7dKnGfF9tcg13ICOgmOtd3FDlcorLfbJZ3vYBcBtWe3jRNnrCTVsbXCNeauOmyYVvhV5anJT3QUDeHQrgzdPZ3CcK7JwLCiGCt7Lk/mS+JGOemG1axzbF0Kdy+pw/gDm9zaI2ea7ru/JQ0P2mDXHT1bf/vpxmThlrck97brfJPsGyvTm9asXnGf3NaC+a4UzSCqgS48udh+1tTfdH4DzS9qc8RDtdnuKpTKvCZLGMJUEChBXkQFTt4EMazJyTzs+OpxyfvTRHhilVcC+esXpfh/lsw2GH7FbvJIwL46911v/2rXytDpexNOzLe9fau6c/dC/zS3yO8hms/myEJweYmCXScSEhBFHrTRBbMICP8XzHdV5w2pLczgEa2iY8kwM0deKh717A013YI2Li+Q/LABSabHFsGMDfzsPHm3dMy1N9j2WAyp8iJEN7/Rr9IbN8O/E6Wkz19KxJ41aF4zLpIJytY7hpGE3C5ELySVbX9OyNj1DhwW+cDTs4vTc7+Ad4Mt7BJ371TYV+zhFZd270aS2xopteVHciJXz28iVnwnTm0yYDu6E3WGTSu3c4/IiD1i5HIjbbni0sPpNsrO3WLYxfmNIqVEtBvtzjCd5DXanDhxabMdI4DtXwwX4jpCbEva/8tsvW0UUlOOYDtaInZyZA1kvmLLyq7TxO+wRwqV5IDVBYT1RmzHOYhJL1/zrLT6k1cloKog3fn53JqpuUUremJKPcdNaY1+/GjksZOvHj70y8nHXY+d+uXw4eWTj8MGFfs39qcD1oppVH4a4FZVjlzUum4jCnadSFAgBN+KN7pgpoBwY+iqksqewzjlY75EtZU9wQ4QZDObDuuV6s6A1269T7rvPnbfN31jFS13SjBV7vcKOZZDos1gxDY0XKow7MHFBBfSX88Vt2+/hrNcH7cI9ZoXN17vS3Ml80XhrmPHznqXLsJ01duc+l2V6l019zY8/lBQf83VerhybpnHHocgyCuSy7HLjqrWKFOSpsHrorqDiuVyc1WzE2pv+zzfvLqZ/rd1DR9pX3ai6zLl80thZS/SQECYHk+gC03Rv9pHTeP//6zojc+QVv77EoDhUfV4UXMlBcrTF2m2HQBWAu1v4u3Rp+WyHDSxytXoD5nn+H+Eciiq0n3n9EME0FHe53PebJK3Tfg9tsp8D/DRlYeOitt/eOmXv01Rf11jvgQCFACB3zeuIRJZ6ViBFRSsm2pnMooklEGePARwgQEIZHgMbKMNJlNbdOnA4BR8CU/AjcrDkZXd/2mVMgDAN18nQDfuJcYLBMd4N4MCjjwG8eLAG/w1JgmtfJykpLiQZJjAfUkeA9iV5NPMgsSAfnTLIpCgXngcBElpEtj3nMECy3S1FXS4jRS0KEoSKhQ1dSMeFSPUQIGiY8ivq6NrlmUqasZaCgbiKgaGFOy7jjOMQQxjKEPNncf9PI4PNmDj/Y2ihL0PnY1+j8wqG3rOG5wjHSsfImXICgUqYzhmucSgZQ2cl0zlVOOW1VU+IPE+nHKkN+tpZjCD2U1BW44VzbH9us80v4fZzp9v5SSGomBR4AGh+SsSdd6dAAAA) format('woff2');
+      font-style: normal;
+      font-weight: 400;
+    }
+    @keyframes reveal {
+      0%, 62% { opacity: 1; transform: scale(1); }
+      65%, 69% { opacity: 0; transform: scale(.84); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes tileflip {
+      0%, 62% { opacity: 1; transform: perspective(300px) rotateY(0); }
+      65%, 69% { opacity: 0; transform: perspective(300px) rotateY(90deg); }
+      100% { opacity: 1; transform: perspective(300px) rotateY(0); }
+    }
+    @keyframes blockdrop {
+      0%, 62% { opacity: 1; transform: translateY(0); }
+      65%, 69% { opacity: 0; transform: translateY(-14px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes sweep {
+      0%, 68% { opacity: 0; transform: translateX(-140%); }
+      72% { opacity: .48; }
+      92%, 100% { opacity: 0; transform: translateX(140%); }
+    }
+    .card-bg { fill: #FBF3EC; }
+    .card-border { fill: none; stroke: #EAD3CC; stroke-width: 2; }
+    .muted { fill: #7A5E5A; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transform: none !important;
+      }
+    }
+  </style>
+    </defs>
+    <rect class="card-bg" width="1280" height="104" rx="16"/>
+    <rect class="card-border" x="1" y="1" width="1278" height="102" rx="15"/>
+
+    <text x="52" y="46" fill="#1E0B0C" font-family="JetBrainsMono, monospace" font-size="16" font-weight="700" text-anchor="start" >LET’S CONNECT</text>
+    <text x="52" y="74" fill="#7A5E5A" font-family="JetBrainsMono, monospace" font-size="12" font-weight="400" text-anchor="start" >Find me around the web.</text>
+    <rect x="1150" y="38" width="10" height="10" rx="2" fill="#F7C6BF"/>
+    <rect x="1165" y="38" width="10" height="10" rx="2" fill="#F08A80"/>
+    <rect x="1180" y="38" width="10" height="10" rx="2" fill="#E1141A"/>
+    <rect x="1195" y="38" width="10" height="10" rx="2" fill="#9A0B10"/>
+
+  </svg>

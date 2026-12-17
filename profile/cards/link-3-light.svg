@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="295" height="102" viewBox="0 0 295 102" role="img">
+    <defs>
+      <style>
+    @font-face {
+      font-family: JetBrainsMono;
+      src: url(data:font/woff2;base64,d09GMgABAAAAAAT0ABAAAAAACfwAAASYAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhxaBmA/U1RBVF4AfBEICoc0hWsLJgABNgIkA0gEIAWEPgcgDAcb8wczo8LGAUBqH0P2XyyYU7Tdc9AKhSGB0Was4znHLHGhEhsLo/yClLM5pEF1CBvdR/olybvVD4P48qfuu/vSSHciE8sxYBVglGWgMLR2KoIu3GGN1LMgSBXyfPu5G57xOMXkz/T+xPVmf5hF9+SVR/LURCtRKvQ/gD/8AEgp7e2xNbV/BRLqaxGFLDtdRQ5YEaGrUFU1qhqGrACFIeWWuRkzu2zQ3eRAvX1CBPABAAoHwYNgsAh+/AhBgggCGPLJR4aPHD8dDw7AfwEIYOjOUNTE6eHFrauXEgBk+tRxYcwPM7hhK1m8rH0xHkAQcExcDbtR7CdYHBWRHbhAbSoiwDi2uzTRVQaDAi++srDv2KHAZcIs1X/+Yphfj1QbBnLwSRJUuboPhHEhCB4UkI4GSlHr5s1fLcCC1a2LJYhQTiZuNIKSEAACaECJIztAnQdU80RpArkKgAL0wQbJXs9hPpBJCI2bMCMZw3gmM5U5LGARS/8LwowYAhMxs78Lc969WzeuXTh15iTBFxHkv4IQUnlcKZAGYkCiQDaQDgAIxajQfwmHEbg4sM/43KmpAb836M0K5Brjz/RZlx8fAFIDFc6K1QiDjWPBWUeTFDTuSSREe62maXc8jmrdxEmdyaTdXNQRi83cnOTBhNkUg+64dfVqSNIYpa2nIRYzsDi9zkRxoHVTQnLtMVtSbWeKdYyYmo79UAKhOw8jNnxtdVFzo8jGYvUzrH67DdIOv7p1q7KzbKTOzDQ1D7Zy97QyuvP2AwsWbboonZf4a1ygQ/h84vGc/rPN2laut4Hwl1zf/QkUANnl7NrmkvOBoXwLOhvwNf5aaq7QlFnoR+6K+FJqKt+PcQRqvHioHwtBHY4FhR7XDEGoh1ioAVqEElyik8QuoUCK1HA1CPSliLM4YRxyIvJtKja7ZjaFKo1YolILN0FDnzDKYgelOgOCdQfS7DJ7hDO/wJOrBEK5krcArFeiEDoJxwt2hVUrqa8nTR/7Hn2otl5q1TCMPKlSsieBjDw+lMv2ZI2g0wsjTFZIWrOygrkewkRQFnWxxZ+pELN+Er4axbClFWdAmVIihkrYnAIXM6ZeW3+MEzszleb70f3swc95t5UPRejgz6LfQHl0QVopnDByxLTWOZGV0fn93nF4smGDm6jZUGwtKLQVF9sKC6yocnyAm5Qg35N0YAaoGu01txFA9XTOzNnCDQf7f/Vo/Rbgwe1De8D179/89LOPThXRzwE3CgCB/8GqIhO4F81B8JOpKkJUgtmgGSwwreqCiKkBSpphah7+SgCvECCVnR6Ou6+4mUYBlk0acbzA+R8VVcjnIVUR4DpV059dVIda5lJd5DKe4qaaLlwCPjItzhFqSA3iw/ynQhhguY0oRIva4Wgexd1JlM4M65LD+GAUFYeMRJHotiXTI/nooCs5OISIIhnrwfr7t1vIXAx5cMNyCXW48PLhxuQX9suJ0sTgF9NkrC9ykh0dkJziyVtZBolsMr51KzgynCEGFxnajvx5w6UhQW9vGg1nRmI9caLQe8Gsvd8Nt5f7qv0nMQBIpbfyP3vlrAIAAAA=) format('woff2');
+      font-style: normal;
+      font-weight: 400;
+    }
+    @keyframes reveal {
+      0%, 62% { opacity: 1; transform: scale(1); }
+      65%, 69% { opacity: 0; transform: scale(.84); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes tileflip {
+      0%, 62% { opacity: 1; transform: perspective(300px) rotateY(0); }
+      65%, 69% { opacity: 0; transform: perspective(300px) rotateY(90deg); }
+      100% { opacity: 1; transform: perspective(300px) rotateY(0); }
+    }
+    @keyframes blockdrop {
+      0%, 62% { opacity: 1; transform: translateY(0); }
+      65%, 69% { opacity: 0; transform: translateY(-14px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes sweep {
+      0%, 68% { opacity: 0; transform: translateX(-140%); }
+      72% { opacity: .48; }
+      92%, 100% { opacity: 0; transform: translateX(140%); }
+    }
+    .card-bg { fill: #FBF3EC; }
+    .card-border { fill: none; stroke: #EAD3CC; stroke-width: 2; }
+    .muted { fill: #7A5E5A; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transform: none !important;
+      }
+    }
+  </style>
+    </defs>
+    <rect class="card-bg" width="295" height="102" rx="16"/>
+    <rect class="card-border" x="1" y="1" width="293" height="100" rx="15"/>
+
+    <rect x="14" y="14" width="267" height="74" rx="8" fill="#FBF3EC" stroke="#EAD3CC"/>
+    <rect x="24" y="27" width="44" height="44" rx="6" fill="#F7C6BF"/>
+    <g transform="translate(24 34)" fill="none" stroke="#1E0B0C" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="round">
+      <path d="M3 3h18v18H3zM7 8h10M7 12h10M7 16h6"/>
+    </g>
+    <text x="82" y="54" fill="#1E0B0C" font-family="JetBrainsMono, monospace" font-size="11" font-weight="600" text-anchor="start" >LinkedIn</text>
+    <text x="82" y="72" fill="#7A5E5A" font-family="JetBrainsMono, monospace" font-size="7" font-weight="500" text-anchor="start" >OPEN PROFILE</text>
+    <rect x="241" y="47" width="5" height="5" rx="1" fill="#F08A80"/><rect x="249" y="47" width="5" height="5" rx="1" fill="#E1141A"/><rect x="257" y="47" width="5" height="5" rx="1" fill="#9A0B10"/>
+
+  </svg>

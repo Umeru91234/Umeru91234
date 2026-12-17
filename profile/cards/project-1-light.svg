@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="250" viewBox="0 0 630 250" role="img">
+    <defs>
+      <style>
+    @font-face {
+      font-family: JetBrainsMono;
+      src: url(data:font/woff2;base64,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) format('woff2');
+      font-style: normal;
+      font-weight: 400;
+    }
+    @keyframes reveal {
+      0%, 62% { opacity: 1; transform: scale(1); }
+      65%, 69% { opacity: 0; transform: scale(.84); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes tileflip {
+      0%, 62% { opacity: 1; transform: perspective(300px) rotateY(0); }
+      65%, 69% { opacity: 0; transform: perspective(300px) rotateY(90deg); }
+      100% { opacity: 1; transform: perspective(300px) rotateY(0); }
+    }
+    @keyframes blockdrop {
+      0%, 62% { opacity: 1; transform: translateY(0); }
+      65%, 69% { opacity: 0; transform: translateY(-14px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes sweep {
+      0%, 68% { opacity: 0; transform: translateX(-140%); }
+      72% { opacity: .48; }
+      92%, 100% { opacity: 0; transform: translateX(140%); }
+    }
+    .card-bg { fill: #FBF3EC; }
+    .card-border { fill: none; stroke: #EAD3CC; stroke-width: 2; }
+    .muted { fill: #7A5E5A; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transform: none !important;
+      }
+    }
+  </style>
+    </defs>
+    <rect class="card-bg" width="630" height="250" rx="16"/>
+    <rect class="card-border" x="1" y="1" width="628" height="248" rx="15"/>
+
+    <rect x="1" y="1" width="628" height="248" rx="15" fill="#FBF3EC"/>
+    <rect x="20" y="20" width="34" height="34" rx="6" fill="#F1E2DD"/>
+    <rect x="30" y="30" width="14" height="14" rx="2" fill="#E1141A"/>
+    <text x="68" y="43" fill="#1E0B0C" font-family="JetBrainsMono, monospace" font-size="14" font-weight="700" text-anchor="start" >Todo Chatbot</text>
+    <text x="28" y="91" fill="#7A5E5A" font-family="JetBrainsMono, monospace" font-size="10" font-weight="400" text-anchor="start" >A full-stack AI-powered task management application with intelligent</text><text x="28" y="110" fill="#7A5E5A" font-family="JetBrainsMono, monospace" font-size="10" font-weight="400" text-anchor="start" >chatbot integration, secure authentication, and personalized task</text><text x="28" y="129" fill="#7A5E5A" font-family="JetBrainsMono, monospace" font-size="10" font-weight="400" text-anchor="start" >management</text>
+    <rect x="28" y="164" width="9" height="9" rx="2" fill="#3178C6"/>
+    <text x="45" y="173" fill="#1E0B0C" font-family="JetBrainsMono, monospace" font-size="9" font-weight="500" text-anchor="start" >TypeScript</text>
+    <text x="600" y="173" fill="#7A5E5A" font-family="JetBrainsMono, monospace" font-size="8" font-weight="500" text-anchor="end" >REPO 01</text>
+    <g style="animation: reveal 12s cubic-bezier(.2,.7,.2,1) 0.000s infinite both; transform-box: fill-box; transform-origin: center">
+      <rect x="28" y="206" width="84" height="22" rx="4" fill="#F7C6BF"/>
+      <text x="70" y="221" fill="#1E0B0C" font-family="JetBrainsMono, monospace" font-size="8" font-weight="500" text-anchor="middle" >AI Chatbot</text>
+    </g><g style="animation: reveal 12s cubic-bezier(.2,.7,.2,1) 0.233s infinite both; transform-box: fill-box; transform-origin: center">
+      <rect x="121" y="206" width="115" height="22" rx="4" fill="#F7C6BF"/>
+      <text x="178.5" y="221" fill="#1E0B0C" font-family="JetBrainsMono, monospace" font-size="8" font-weight="500" text-anchor="middle" >Task Management</text>
+    </g><g style="animation: reveal 12s cubic-bezier(.2,.7,.2,1) 0.467s infinite both; transform-box: fill-box; transform-origin: center">
+      <rect x="245" y="206" width="84" height="22" rx="4" fill="#F7C6BF"/>
+      <text x="287" y="221" fill="#1E0B0C" font-family="JetBrainsMono, monospace" font-size="8" font-weight="500" text-anchor="middle" >Full Stack</text>
+    </g>
+
+  </svg>

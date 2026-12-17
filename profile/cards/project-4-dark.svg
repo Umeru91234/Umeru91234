@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="250" viewBox="0 0 630 250" role="img">
+    <defs>
+      <style>
+    @font-face {
+      font-family: JetBrainsMono;
+      src: url(data:font/woff2;base64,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) format('woff2');
+      font-style: normal;
+      font-weight: 400;
+    }
+    @keyframes reveal {
+      0%, 62% { opacity: 1; transform: scale(1); }
+      65%, 69% { opacity: 0; transform: scale(.84); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes tileflip {
+      0%, 62% { opacity: 1; transform: perspective(300px) rotateY(0); }
+      65%, 69% { opacity: 0; transform: perspective(300px) rotateY(90deg); }
+      100% { opacity: 1; transform: perspective(300px) rotateY(0); }
+    }
+    @keyframes blockdrop {
+      0%, 62% { opacity: 1; transform: translateY(0); }
+      65%, 69% { opacity: 0; transform: translateY(-14px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes sweep {
+      0%, 68% { opacity: 0; transform: translateX(-140%); }
+      72% { opacity: .48; }
+      92%, 100% { opacity: 0; transform: translateX(140%); }
+    }
+    .card-bg { fill: #140A0B; }
+    .card-border { fill: none; stroke: #2E1A1C; stroke-width: 2; }
+    .muted { fill: #A98F8B; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transform: none !important;
+      }
+    }
+  </style>
+    </defs>
+    <rect class="card-bg" width="630" height="250" rx="16"/>
+    <rect class="card-border" x="1" y="1" width="628" height="248" rx="15"/>
+
+    <rect x="1" y="1" width="628" height="248" rx="15" fill="#140A0B"/>
+    <rect x="20" y="20" width="34" height="34" rx="6" fill="#24100F"/>
+    <rect x="30" y="30" width="14" height="14" rx="2" fill="#E1141A"/>
+    <text x="68" y="43" fill="#FBF3EC" font-family="JetBrainsMono, monospace" font-size="14" font-weight="700" text-anchor="start" >Enterprise ERP Management System</text>
+    <text x="28" y="91" fill="#A98F8B" font-family="JetBrainsMono, monospace" font-size="10" font-weight="400" text-anchor="start" >A comprehensive hostel and hotel management ERP system designed for South</text><text x="28" y="110" fill="#A98F8B" font-family="JetBrainsMono, monospace" font-size="10" font-weight="400" text-anchor="start" >African government operations, featuring accommodation records, hotel</text><text x="28" y="129" fill="#A98F8B" font-family="JetBrainsMono, monospace" font-size="10" font-weight="400" text-anchor="start" >details, invoice management, financial tracking, and centralized…</text>
+    <rect x="28" y="164" width="9" height="9" rx="2" fill="#4F5D95"/>
+    <text x="45" y="173" fill="#FBF3EC" font-family="JetBrainsMono, monospace" font-size="9" font-weight="500" text-anchor="start" >PHP</text>
+    <text x="600" y="173" fill="#A98F8B" font-family="JetBrainsMono, monospace" font-size="8" font-weight="500" text-anchor="end" >REPO 04</text>
+    <g style="animation: reveal 12s cubic-bezier(.2,.7,.2,1) 0.700s infinite both; transform-box: fill-box; transform-origin: center">
+      <rect x="28" y="206" width="84" height="22" rx="4" fill="#5A0D12"/>
+      <text x="70" y="221" fill="#FBF3EC" font-family="JetBrainsMono, monospace" font-size="8" font-weight="500" text-anchor="middle" >ERP System</text>
+    </g><g style="animation: reveal 12s cubic-bezier(.2,.7,.2,1) 0.933s infinite both; transform-box: fill-box; transform-origin: center">
+      <rect x="121" y="206" width="133.60000000000002" height="22" rx="4" fill="#5A0D12"/>
+      <text x="187.8" y="221" fill="#FBF3EC" font-family="JetBrainsMono, monospace" font-size="8" font-weight="500" text-anchor="middle" >Invoice Management</text>
+    </g><g style="animation: reveal 12s cubic-bezier(.2,.7,.2,1) 1.167s infinite both; transform-box: fill-box; transform-origin: center">
+      <rect x="263.6" y="206" width="152.20000000000002" height="22" rx="4" fill="#5A0D12"/>
+      <text x="339.70000000000005" y="221" fill="#FBF3EC" font-family="JetBrainsMono, monospace" font-size="8" font-weight="500" text-anchor="middle" >Enterprise Management</text>
+    </g>
+
+  </svg>

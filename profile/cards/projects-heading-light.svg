@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="118" viewBox="0 0 1280 118" role="img">
+    <defs>
+      <style>
+    @font-face {
+      font-family: JetBrainsMono;
+      src: url(data:font/woff2;base64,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) format('woff2');
+      font-style: normal;
+      font-weight: 400;
+    }
+    @keyframes reveal {
+      0%, 62% { opacity: 1; transform: scale(1); }
+      65%, 69% { opacity: 0; transform: scale(.84); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes tileflip {
+      0%, 62% { opacity: 1; transform: perspective(300px) rotateY(0); }
+      65%, 69% { opacity: 0; transform: perspective(300px) rotateY(90deg); }
+      100% { opacity: 1; transform: perspective(300px) rotateY(0); }
+    }
+    @keyframes blockdrop {
+      0%, 62% { opacity: 1; transform: translateY(0); }
+      65%, 69% { opacity: 0; transform: translateY(-14px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes sweep {
+      0%, 68% { opacity: 0; transform: translateX(-140%); }
+      72% { opacity: .48; }
+      92%, 100% { opacity: 0; transform: translateX(140%); }
+    }
+    .card-bg { fill: #FBF3EC; }
+    .card-border { fill: none; stroke: #EAD3CC; stroke-width: 2; }
+    .muted { fill: #7A5E5A; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transform: none !important;
+      }
+    }
+  </style>
+    </defs>
+    <rect class="card-bg" width="1280" height="118" rx="16"/>
+    <rect class="card-border" x="1" y="1" width="1278" height="116" rx="15"/>
+
+    <text x="52" y="46" fill="#1E0B0C" font-family="JetBrainsMono, monospace" font-size="16" font-weight="700" text-anchor="start" >SELECTED WORK</text>
+    <text x="52" y="77" fill="#7A5E5A" font-family="JetBrainsMono, monospace" font-size="13" font-weight="400" text-anchor="start" >A few things I have built, shipped, and learned from.</text>
+    <g transform="translate(1110 36)">
+      <rect x="0" y="0" width="11" height="11" rx="2" fill="#F1E2DD"/><rect x="16" y="0" width="11" height="11" rx="2" fill="#F08A80"/><rect x="32" y="0" width="11" height="11" rx="2" fill="#9A0B10"/><rect x="48" y="0" width="11" height="11" rx="2" fill="#F7C6BF"/><rect x="0" y="16" width="11" height="11" rx="2" fill="#E1141A"/><rect x="16" y="16" width="11" height="11" rx="2" fill="#F1E2DD"/><rect x="32" y="16" width="11" height="11" rx="2" fill="#F08A80"/><rect x="48" y="16" width="11" height="11" rx="2" fill="#9A0B10"/><rect x="0" y="32" width="11" height="11" rx="2" fill="#F7C6BF"/><rect x="16" y="32" width="11" height="11" rx="2" fill="#E1141A"/><rect x="32" y="32" width="11" height="11" rx="2" fill="#F1E2DD"/><rect x="48" y="32" width="11" height="11" rx="2" fill="#F08A80"/><rect x="0" y="48" width="11" height="11" rx="2" fill="#9A0B10"/><rect x="16" y="48" width="11" height="11" rx="2" fill="#F7C6BF"/><rect x="32" y="48" width="11" height="11" rx="2" fill="#E1141A"/><rect x="48" y="48" width="11" height="11" rx="2" fill="#F1E2DD"/>
+    </g>
+
+  </svg>

@@ -5,7 +5,15 @@
   "header": {
     "name": "M.Umer",
     "role": "Full stack developer",
-    "location": "Karachi, Pakistan"
+    "location": "Karachi, Pakistan",
+    "photo": "avatar.jpg",
+    "photoRotation": 270,
+    "photoCrop": {
+      "left": 0.38,
+      "top": 0,
+      "width": 0.326,
+      "height": 0.58
+    }
   },
   "about": [
     "I'm working on business solutions",
@@ -29,10 +37,7 @@
     "GitHub",
     "VS Code",
     "Figma",
-    "Docker",
-    "Python",
-    "AI tools",
-    "Mcp"
+    "Docker"
   ],
   "projects": [
     {
@@ -104,6 +109,6 @@
   },
   "animation": {
     "loopDuration": 12,
-    "buildDelay": 0.1
+    "buildDelay": 0.08
   }
 }
