@@ -1,0 +1,109 @@
+{
+  "github": {
+    "username": "Umeru91234"
+  },
+  "header": {
+    "name": "M.Umer",
+    "role": "Full stack developer",
+    "location": "Karachi, Pakistan"
+  },
+  "about": [
+    "I'm working on business solutions",
+    "Cloud services and PCAO-F FDE's",
+    "Restaurant waste management system for restaurants",
+    "2024"
+  ],
+  "stack": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Tailwind CSS",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "PostgreSQL",
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Figma",
+    "Docker",
+    "Python",
+    "AI tools",
+    "Mcp"
+  ],
+  "projects": [
+    {
+      "name": "Todo Chatbot",
+      "url": "https://github.com/Umeru91234/Todo-chatbot",
+      "description": "A full-stack AI-powered task management application with intelligent chatbot integration, secure authentication, and personalized task management",
+      "language": "TypeScript",
+      "tags": ["AI Chatbot", "Task Management", "Full Stack"]
+    },
+    {
+      "name": "Inventory Management System",
+      "url": "https://github.com/Umeru91234/Shayan-backend",
+      "description": "A backend inventory management system designed to manage products, monitor stock levels, and streamline inventory operations",
+      "language": "JavaScript",
+      "tags": ["Inventory Management", "Backend", "Stock Control"]
+    },
+    {
+      "name": "Centurian Restaurant",
+      "url": "https://github.com/Umeru91234/centurian",
+      "description": "A modern and responsive restaurant website designed to showcase restaurant information, menus, and provide an engaging customer experience",
+      "language": "HTML/CSS/JavaScript",
+      "tags": ["Restaurant Website", "Responsive Design", "UI/UX"]
+    },
+    {
+      "name": "Enterprise ERP Management System",
+      "url": "https://github.com/Umeru91234/php",
+      "description": "A comprehensive hostel and hotel management ERP system designed for South African government operations, featuring accommodation records, hotel details, invoice management, financial tracking, and centralized administrative operations",
+      "language": "PHP",
+      "tags": ["ERP System", "Invoice Management", "Enterprise Management"]
+    }
+  ],
+  "links": [
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/muhammad_umer_2006/",
+      "icon": "instagram"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/Umeru91234/",
+      "icon": "github"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/muhammad-umer-0313bb307/",
+      "icon": "linkedin"
+    },
+    {
+      "name": "email",
+      "url": "mailto:umeru4345@gmal.com",
+      "icon": "mail"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A"
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B"
+    },
+    "squaresLight": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+    "squaresDark": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+  },
+  "animation": {
+    "loopDuration": 12,
+    "buildDelay": 0.1
+  }
+}

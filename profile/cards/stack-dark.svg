@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" role="img">
+  <defs>
+    <style>
+      .card-bg { fill: #140A0B; }
+      .card-border { fill: none; stroke: #2E1A1C; stroke-width: 2; }
+      .text-main { fill: #FBF3EC; font-family: 'JetBrains Mono', monospace; }
+      .text-secondary { fill: #A98F8B; font-family: 'JetBrains Mono', monospace; }
+    </style>
+  </defs>
+  <rect class="card-bg" width="1280" height="520" rx="12" />
+  <rect class="card-border" x="1" y="1" width="1278" height="518" rx="12" />
+  
+  <style>
+    @keyframes tileFlipdark {
+      0%, 15% { opacity: 0; transform: rotateY(90deg); }
+      20%, 85% { opacity: 1; transform: rotateY(0deg); }
+      90%, 100% { opacity: 1; transform: rotateY(0deg); }
+    }
+  </style>
+
+  <text x="40" y="40" font-size="20" fill="#FBF3EC" font-family="'JetBrains Mono', monospace" text-anchor="start" font-weight="bold">Tech Stack</text>
+
+  <g transform="translate(40, 70)">
+    
+        <g transform="translate(0, 0)" opacity="0" style="animation: tileFlipdark 12s ease 0s infinite">
+          <rect width="130" height="80" rx="8" fill="#140A0B" stroke="#2E1A1C" stroke-width="1" />
+          <rect x="15" y="15" width="50" height="50" rx="4" fill="#E1141A" />
+          <text x="75" y="45" font-size="12" fill="#FBF3EC" font-family="'JetBrains Mono', monospace" text-anchor="start" font-weight="bold">HTML5</text>
+        </g>
+      
+        <g transform="translate(150, 0)" opacity="0" style="animation: tileFlipdark 12s ease 0.05s infinite">
+          <rect width="130" height="80" rx="8" fill="#140A0B" stroke="#2E1A1C" stroke-width="1" />
+          <rect x="15" y="15" width="50" height="50" rx="4" fill="#E1141A" />
+          <text x="75" y="45" font-size="12" fill="#FBF3EC" font-family="'JetBrains Mono', monospace" text-anchor="start" font-weight="bold">CSS3</text>
+        </g>
+      
+        <g transform="translate(300, 0)" opacity="0" style="animation: tileFlipdark 12s ease 0.1s infinite">
+          <rect width="130" height="80" rx="8" fill="#140A0B" stroke="#2E1A1C" stroke-width="1" />
+          <rect x="15" y="15" width="50" height="50" rx="4" fill="#E1141A" />
+          <text x="75" y="45" font-size="12" fill="#FBF3EC" font-family="'JetBrains Mono', monospace" text-anchor="start" font-weight="bold">JavaScript</text>
+        </g>
+      
+        <g transform="translate(450, 0)" opacity="0" style="animation: tileFlipdark 12s ease 0.15000000000000002s infinite">
+          <rect width="130" height="80" rx="8" fill="#140A0B" stroke="#2E1A1C" stroke-width="1" />
+          <rect x="15" y="15" width="50" height="50" rx="4" fill="#E1141A" />
+          <text x="75" y="45" font-size="12" fill="#FBF3EC" font-family="'JetBrains Mono', monospace" text-anchor="start" font-weight="bold">TypeScript</text>
+        </g>
+      
+        <g transform="translate(600, 0)" opacity="0" style="animation: tileFlipdark 12s ease 0.2s infinite">
+          <rect width="130" height="80" rx="8" fill="#140A0B" stroke="#2E1A1C" stroke-width="1" />
+          <rect x="15" y="15" width="50" height="50" rx="4" fill="#E1141A" />
+          <text x="75" y="45" font-size="12" fill="#FBF3EC" font-family="'JetBrains Mono', monospace" text-anchor="start" font-weight="bold">React</text>
+        </g>
+      
+        <g transform="translate(750, 0)" opacity="0" style="animation: tileFlipdark 12s ease 0.25s infinite">
+          <rect width="130" height="80" rx="8" fill="#140A0B" stroke="#2E1A1C" stroke-width="1" />
+          <rect x="15" y="15" width="50" height="50" rx="4" fill="#E1141A" />
+          <text x="75" y="45" font-size="12" fill="#FBF3EC" font-family="'JetBrains Mono', monospace" text-anchor="start" font-weight="bold">Next.js</text>
+        </g>
+      
+        <g transform="translate(900, 0)" opacity="0" style="animation: tileFlipdark 12s ease 0.30000000000000004s infinite">
+          <rect width="130" height="80" rx="8" fill="#140A0B" stroke="#2E1A1C" stroke-width="1" />
+          <rect x="15" y="15" width="50" height="50" rx="4" fill="#E1141A" />
+          <text x="75" y="45" font-size="12" fill="#FBF3EC" font-family="'JetBrains Mono', monospace" text-anchor="start" font-weight="bold">Tailwind CSS</text>
+        </g>
+      
+        <g transform="translate(1050, 0)" opacity="0" style="animation: tileFlipdark 12s ease 0.35000000000000003s infinite">
+          <rect width="130" height="80" rx="8" fill="#140A0B" stroke="#2E1A1C" stroke-width="1" />
+          <rect x="15" y="15" width="50" height="50" rx="4" fill="#E1141A" />
+          <text x="75" y="45" font-size="12" fill="#FBF3EC" font-family="'JetBrains Mono', monospace" text-anchor="start" font-weight="bold">Node.js</text>
+        </g>
+      
+        <g transform="translate(0, 100)" opacity="0" style="animation: tileFlipdark 12s ease 0.4s infinite">
+          <rect width="130" height="80" rx="8" fill="#140A0B" stroke="#2E1A1C" stroke-width="1" />
+          <rect x="15" y="15" width="50" height="50" rx="4" fill="#E1141A" />
+          <text x="75" y="45" font-size="12" fill="#FBF3EC" font-family="'JetBrains Mono', monospace" text-anchor="start" font-weight="bold">Express</text>
+        </g>
+      
+        <g transform="translate(150, 100)" opacity="0" style="animation: tileFlipdark 12s ease 0.45s infinite">
+          <rect width="130" height="80" rx="8" fill="#140A0B" stroke="#2E1A1C" stroke-width="1" />
+          <rect x="15" y="15" width="50" height="50" rx="4" fill="#E1141A" />
+          <text x="75" y="45" font-size="12" fill="#FBF3EC" font-family="'JetBrains Mono', monospace" text-anchor="start" font-weight="bold">MongoDB</text>
+        </g>
+      
+        <g transform="translate(300, 100)" opacity="0" style="animation: tileFlipdark 12s ease 0.5s infinite">
+          <rect width="130" height="80" rx="8" fill="#140A0B" stroke="#2E1A1C" stroke-width="1" />
+          <rect x="15" y="15" width="50" height="50" rx="4" fill="#E1141A" />
+          <text x="75" y="45" font-size="12" fill="#FBF3EC" font-family="'JetBrains Mono', monospace" text-anchor="start" font-weight="bold">PostgreSQL</text>
+        </g>
+      
+        <g transform="translate(450, 100)" opacity="0" style="animation: tileFlipdark 12s ease 0.55s infinite">
+          <rect width="130" height="80" rx="8" fill="#140A0B" stroke="#2E1A1C" stroke-width="1" />
+          <rect x="15" y="15" width="50" height="50" rx="4" fill="#E1141A" />
+          <text x="75" y="45" font-size="12" fill="#FBF3EC" font-family="'JetBrains Mono', monospace" text-anchor="start" font-weight="bold">Git</text>
+        </g>
+      
+        <g transform="translate(600, 100)" opacity="0" style="animation: tileFlipdark 12s ease 0.6000000000000001s infinite">
+          <rect width="130" height="80" rx="8" fill="#140A0B" stroke="#2E1A1C" stroke-width="1" />
+          <rect x="15" y="15" width="50" height="50" rx="4" fill="#E1141A" />
+          <text x="75" y="45" font-size="12" fill="#FBF3EC" font-family="'JetBrains Mono', monospace" text-anchor="start" font-weight="bold">GitHub</text>
+        </g>
+      
+        <g transform="translate(750, 100)" opacity="0" style="animation: tileFlipdark 12s ease 0.65s infinite">
+          <rect width="130" height="80" rx="8" fill="#140A0B" stroke="#2E1A1C" stroke-width="1" />
+          <rect x="15" y="15" width="50" height="50" rx="4" fill="#E1141A" />
+          <text x="75" y="45" font-size="12" fill="#FBF3EC" font-family="'JetBrains Mono', monospace" text-anchor="start" font-weight="bold">VS Code</text>
+        </g>
+      
+        <g transform="translate(900, 100)" opacity="0" style="animation: tileFlipdark 12s ease 0.7000000000000001s infinite">
+          <rect width="130" height="80" rx="8" fill="#140A0B" stroke="#2E1A1C" stroke-width="1" />
+          <rect x="15" y="15" width="50" height="50" rx="4" fill="#E1141A" />
+          <text x="75" y="45" font-size="12" fill="#FBF3EC" font-family="'JetBrains Mono', monospace" text-anchor="start" font-weight="bold">Figma</text>
+        </g>
+      
+        <g transform="translate(1050, 100)" opacity="0" style="animation: tileFlipdark 12s ease 0.75s infinite">
+          <rect width="130" height="80" rx="8" fill="#140A0B" stroke="#2E1A1C" stroke-width="1" />
+          <rect x="15" y="15" width="50" height="50" rx="4" fill="#E1141A" />
+          <text x="75" y="45" font-size="12" fill="#FBF3EC" font-family="'JetBrains Mono', monospace" text-anchor="start" font-weight="bold">Docker</text>
+        </g>
+      
+        <g transform="translate(0, 200)" opacity="0" style="animation: tileFlipdark 12s ease 0.8s infinite">
+          <rect width="130" height="80" rx="8" fill="#140A0B" stroke="#2E1A1C" stroke-width="1" />
+          <rect x="15" y="15" width="50" height="50" rx="4" fill="#E1141A" />
+          <text x="75" y="45" font-size="12" fill="#FBF3EC" font-family="'JetBrains Mono', monospace" text-anchor="start" font-weight="bold">Python</text>
+        </g>
+      
+        <g transform="translate(150, 200)" opacity="0" style="animation: tileFlipdark 12s ease 0.8500000000000001s infinite">
+          <rect width="130" height="80" rx="8" fill="#140A0B" stroke="#2E1A1C" stroke-width="1" />
+          <rect x="15" y="15" width="50" height="50" rx="4" fill="#E1141A" />
+          <text x="75" y="45" font-size="12" fill="#FBF3EC" font-family="'JetBrains Mono', monospace" text-anchor="start" font-weight="bold">AI tools</text>
+        </g>
+      
+        <g transform="translate(300, 200)" opacity="0" style="animation: tileFlipdark 12s ease 0.9s infinite">
+          <rect width="130" height="80" rx="8" fill="#140A0B" stroke="#2E1A1C" stroke-width="1" />
+          <rect x="15" y="15" width="50" height="50" rx="4" fill="#E1141A" />
+          <text x="75" y="45" font-size="12" fill="#FBF3EC" font-family="'JetBrains Mono', monospace" text-anchor="start" font-weight="bold">Mcp</text>
+        </g>
+      
+  </g>
+  
+</svg>
